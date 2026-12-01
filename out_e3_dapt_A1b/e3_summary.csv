@@ -1,0 +1,9 @@
+dataset,protocol,features,model,binary_f1_mean,binary_f1_std,binary_recall_mean,binary_recall_std,binary_fpr_mean,binary_fpr_std,macro_f1_class_mean,macro_f1_class_std,n_features_mean,n_features_std
+dapt,H,A1b,ens_smote,0.8825,0.0052,0.979,0.0035,0.08,0.0037,0.5503,0.0059,45.2,1.6432
+dapt,H,A1b,hcapt,0.8662,0.0168,0.9247,0.0152,0.0703,0.0113,0.5358,0.0099,45.2,1.6432
+dapt,R,A1b,ens_smote,0.8818,0.0041,0.9789,0.0016,0.0805,0.0032,0.5462,0.008,44.6,1.1402
+dapt,R,A1b,hcapt,0.8797,0.0079,0.9304,0.007,0.0617,0.0056,0.5325,0.0045,44.6,1.1402
+dapt,S,A1b,ens_smote,0.3783,0.3944,0.6662,0.285,0.0616,0.0228,,,42.0,4.0825
+dapt,S,A1b,hcapt,0.3431,0.3998,0.5144,0.2261,0.082,0.072,,,42.0,4.0825
+dapt,T,A1b,ens_smote,0.4743,0.3764,0.6577,0.1993,0.0573,0.0404,,,43.75,6.8981
+dapt,T,A1b,hcapt,0.4204,0.3534,0.4747,0.2443,0.0294,0.0165,,,43.75,6.8981

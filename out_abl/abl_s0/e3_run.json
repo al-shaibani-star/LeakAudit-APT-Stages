@@ -1,0 +1,12 @@
+{
+  "datasets": "dapt",
+  "protocols": "RTS",
+  "features": "A0,A1b",
+  "models": "abl",
+  "tau_n": 0.34,
+  "n_min": 100,
+  "gan_epochs": 30,
+  "seed": 0,
+  "out": "out_abl\\abl_s0",
+  "quick": false
+}

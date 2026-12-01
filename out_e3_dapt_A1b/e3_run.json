@@ -1,0 +1,12 @@
+{
+  "datasets": "dapt",
+  "protocols": "RHTS",
+  "features": "A1b",
+  "models": "ens_smote,hcapt",
+  "tau_n": 0.34,
+  "n_min": 100,
+  "gan_epochs": 30,
+  "seed": 0,
+  "out": "out_e3_dapt_A1b",
+  "quick": false
+}

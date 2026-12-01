@@ -1,0 +1,42 @@
+{
+  "experiment": "E1 stage-conditional LeakAudit",
+  "dataset": "DAPT 2020",
+  "protocol": "R",
+  "folds": 5,
+  "quick": false,
+  "tau_raw_nats": 0.2,
+  "tau_n": 0.2885,
+  "n_min": 100,
+  "discrete_mode": "auto",
+  "n_discrete": 22,
+  "n_boot": 200,
+  "seed": 42,
+  "n_flows": 82577,
+  "n_features": 77,
+  "stage_counts": {
+    "Normal": 61912,
+    "Reconnaissance": 11909,
+    "Establish Foothold": 8604,
+    "Lateral Movement": 137,
+    "Data Exfiltration": 15
+  },
+  "unknown_dropped": 0,
+  "dropped_columns": [
+    "Flow ID",
+    "Src IP",
+    "Src Port",
+    "Dst IP",
+    "Dst Port",
+    "Timestamp",
+    "Activity",
+    "Stage"
+  ],
+  "seconds": 1494.9,
+  "versions": {
+    "python": "3.12.10",
+    "sklearn": "1.8.0",
+    "numpy": "2.4.3",
+    "pandas": "2.2.3",
+    "platform": "Windows-11-10.0.26300-SP0"
+  }
+}

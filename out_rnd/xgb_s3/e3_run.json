@@ -1,0 +1,13 @@
+{
+  "datasets": "dapt",
+  "protocols": "RTS",
+  "features": "A0,A1b",
+  "models": "xgb",
+  "tau_n": 0.34,
+  "n_min": 100,
+  "gan_epochs": 30,
+  "seed": 3,
+  "out": "out_rnd\\xgb_s3",
+  "rnd_draws": 20,
+  "quick": false
+}

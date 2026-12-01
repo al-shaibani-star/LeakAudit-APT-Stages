@@ -1,0 +1,88 @@
+{
+  "experiment": "E2 threshold calibration",
+  "datasets": [
+    "nsl-kdd",
+    "edge-iiotset",
+    "cic-ids-2017",
+    "unsw-nb15",
+    "ton-iot-network",
+    "dapt-2020"
+  ],
+  "tau_n_star": 0.34,
+  "p_min": 0.6,
+  "strengths": [
+    0.2,
+    0.4,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "trials": 20,
+  "n_inject": 5,
+  "baseline_trials": 3,
+  "mi_sample": 50000,
+  "grid": "0.01,0.60,0.01",
+  "seed": 42,
+  "quick": false,
+  "per_dataset": {
+    "nsl-kdd": {
+      "rows_train_sample": 50000,
+      "real_columns": 25,
+      "audit_dropped": 15,
+      "H": 0.6924310768087565,
+      "seconds": 61.7
+    },
+    "edge-iiotset": {
+      "rows_train_sample": 50000,
+      "real_columns": 31,
+      "audit_dropped": 12,
+      "H": 0.4241288277544931,
+      "seconds": 52.3
+    },
+    "cic-ids-2017": {
+      "rows_train_sample": 50000,
+      "real_columns": 51,
+      "audit_dropped": 17,
+      "H": 0.29774564773689216,
+      "seconds": 93.0
+    },
+    "unsw-nb15": {
+      "rows_train_sample": 50000,
+      "real_columns": 25,
+      "audit_dropped": 17,
+      "H": 0.652910193190281,
+      "seconds": 57.7
+    },
+    "ton-iot-network": {
+      "rows_train_sample": 50000,
+      "real_columns": 35,
+      "audit_dropped": 7,
+      "H": 0.5484608410653166,
+      "seconds": 30.3
+    },
+    "dapt-2020": {
+      "rows_train_sample": 50000,
+      "real_columns": 35,
+      "audit_dropped": 30,
+      "H": 0.56270836462338,
+      "seconds": 87.2
+    },
+    "_calibration": {
+      "mean_j_max": 0.8628421433089364,
+      "plateau_tau_n": [
+        0.34,
+        0.34
+      ]
+    }
+  },
+  "seconds": 383.6,
+  "versions": {
+    "python": "3.12.10",
+    "sklearn": "1.8.0",
+    "numpy": "2.4.3",
+    "pandas": "2.2.3",
+    "platform": "Windows-11-10.0.26300-SP0"
+  }
+}

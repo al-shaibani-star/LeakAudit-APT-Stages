@@ -1,0 +1,9 @@
+test,features,protocol,tests,sig,second_better,first_better
+audit,abl_full,R,1,1,0,1
+audit,abl_gan,R,1,1,0,1
+audit,abl_none,R,1,1,0,1
+audit,abl_zt,R,1,1,0,1
+gan,A0,R,1,1,1,0
+gan,A1b,R,1,1,1,0
+zt,A0,R,1,1,0,1
+zt,A1b,R,1,1,0,1

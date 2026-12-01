@@ -1,0 +1,7 @@
+dataset,protocol,features,model,binary_f1_mean,binary_f1_std,binary_recall_mean,binary_recall_std,binary_fpr_mean,binary_fpr_std,macro_f1_class_mean,macro_f1_class_std,n_features_mean,n_features_std
+cic,T,A0,xgb,0.2439,0.2708,0.2245,0.3273,0.001,0.0015,,,78.0,0.0
+cic,T,A1b,xgb,0.051,0.0477,0.2059,0.3629,0.0425,0.0562,,,48.25,7.5
+ton,S,A0,xgb,0.9589,0.0535,0.9266,0.0921,0.0058,0.0013,,,32.0,0.0
+ton,S,A1b,xgb,0.9559,0.048,0.9215,0.0845,0.0248,0.0575,,,27.7778,1.3017
+unsw,T,A0,xgb,0.9285,,0.8789,,0.0303,,0.5622,,42.0,
+unsw,T,A1b,xgb,0.9239,,0.8735,,0.0373,,0.4191,,33.0,

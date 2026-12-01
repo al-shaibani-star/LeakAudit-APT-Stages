@@ -1,0 +1,3 @@
+features,protocol,gan_effect_pp_mean,gan_effect_pp_std,zt_effect_pp_mean,zt_effect_pp_std,interaction_pp_mean,interaction_pp_std
+A0,R,0.6197858374812515,,-0.0754858412017112,,-0.06725067158309672,
+A1b,R,0.8052280894339292,,-0.17562479468324899,,-0.35124958936649797,

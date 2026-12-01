@@ -1,0 +1,12 @@
+{
+  "datasets": "dapt,ton,unsw,cic",
+  "protocols": "RHTS",
+  "features": "A0,A1b",
+  "models": "xgb",
+  "tau_n": 0.34,
+  "n_min": 100,
+  "gan_epochs": 30,
+  "seed": 4,
+  "out": "out_seeds\\xgb_s4",
+  "quick": false
+}

@@ -1,0 +1,13 @@
+{
+  "datasets": "dapt",
+  "protocols": "TS",
+  "features": "A0,A1b",
+  "models": "ens_smote,hcapt",
+  "tau_n": 0.34,
+  "n_min": 100,
+  "gan_epochs": 30,
+  "seed": 0,
+  "out": "out_score\\full_s0",
+  "rnd_draws": 0,
+  "quick": false
+}

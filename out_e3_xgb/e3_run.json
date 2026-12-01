@@ -1,0 +1,12 @@
+{
+  "datasets": "cic",
+  "protocols": "RHTS",
+  "features": "A0,A1",
+  "models": "xgb",
+  "tau_n": 0.34,
+  "n_min": 100,
+  "gan_epochs": 30,
+  "seed": 0,
+  "out": "out_e3_xgb",
+  "quick": false
+}
